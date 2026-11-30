@@ -1,0 +1,6 @@
+payment_type,mode_paiement,nb_courses,pourboire_moyen,pourboire_pct
+1,Carte,2420879,4.09,26.1
+0,Autre,401304,0.55,2.8
+2,Especes,364918,0.0,0.0
+4,Litige,33985,0.01,0.0
+3,Gratuit,11574,0.0,0.0

@@ -1,0 +1,8 @@
+pickup_dow,nb_courses,nb_jours,courses_par_jour,ordre,jour
+2,342082,4,85521.0,1,Lundi
+3,423663,4,105916.0,2,Mardi
+4,532080,5,106416.0,3,Mercredi
+5,567350,5,113470.0,4,Jeudi
+6,539834,5,107967.0,5,Vendredi
+7,449933,4,112483.0,6,Samedi
+1,377718,4,94430.0,7,Dimanche
